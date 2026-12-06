@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="24.995%" alt=""></picture><a href="https://t.me/Heck1337"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://steamcommunity.com/id/heck1337/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="15.335%" alt="steam"></picture></a><a href="https://discord.gg/BMTCDDbpFh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="16.552%" alt="discord"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="24.995%" alt=""></picture>
 
-<a href="https://github.com/Heck43/antigravity-web-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-antigravity-web-studio-dark.svg"><img src="assets/project-antigravity-web-studio-light.svg" width="49%" alt="antigravity-web-studio"></picture></a>&nbsp;<a href="https://github.com/Heck43/cpp-journey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cpp-journey-dark.svg"><img src="assets/project-cpp-journey-light.svg" width="49%" alt="cpp-journey"></picture></a>
+<a href="https://github.com/Heck43/homework-cycle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-homework-cycle-dark.svg"><img src="assets/project-homework-cycle-light.svg" width="49%" alt="homework-cycle"></picture></a>&nbsp;<a href="https://github.com/Heck43/cpp-journey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-cpp-journey-dark.svg"><img src="assets/project-cpp-journey-light.svg" width="49%" alt="cpp-journey"></picture></a>
 
 <a href="https://github.com/Heck43/Chess-isometry-Rework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chess-isometry-rework-dark.svg"><img src="assets/project-chess-isometry-rework-light.svg" width="49%" alt="Chess-isometry-Rework"></picture></a>&nbsp;<a href="https://github.com/Heck43/aim_trainer_for_heck43"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aim-trainer-for-heck43-dark.svg"><img src="assets/project-aim-trainer-for-heck43-light.svg" width="49%" alt="aim_trainer_for_heck43"></picture></a>
 
@@ -22,6 +22,4 @@
 
 <a href="https://metawka.github.io/expressive-profile/?from=Heck43"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-
-<p align="center"><img src="https://heck43.github.io/media/boykisser-dance.gif" width="110" alt=":3" /></p>
 </div>
